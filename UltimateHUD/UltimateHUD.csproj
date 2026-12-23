@@ -33,7 +33,12 @@
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Assembly-CSharp-firstpass" HintPath="$(EXILED_REFERENCES)\Assembly-CSharp-firstpass.dll" Private="false" />
+    <Reference Include="DigitalDust" HintPath="$(EXILED_REFERENCES)\DigitalDust.dll" Private="false" />
     <Reference Include="Assembly-CSharp" HintPath="$(EXILED_REFERENCES)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Northwood.SCPSL" HintPath="$(EXILED_REFERENCES)\Northwood.SCPSL.dll" Private="false" />
+    <Reference Include="netstandard" HintPath="$(EXILED_REFERENCES)\netstandard.dll" Private="false" />
+    <Reference Include="LabApi" HintPath="$(EXILED_REFERENCES)\LabApi.dll" Private="false" />
+    <Reference Include="RueI" HintPath="/home/tech/ruei/RueI/bin/Release/net48/RueI.dll" Private="false" />
     <Reference Include="Mirror" HintPath="$(EXILED_REFERENCES)\Mirror.dll" Private="false" />
     <Reference Include="CommandSystem.Core" HintPath="$(EXILED_REFERENCES)\CommandSystem.Core.dll" Private="false" />
     <Reference Include="Pooling" HintPath="$(EXILED_REFERENCES)\Pooling.dll" Private="false" />
@@ -61,12 +66,6 @@
   <ItemGroup>
     <PackageReference Include="Lib.Harmony">
       <Version>2.2.2</Version>
-    </PackageReference>
-    <PackageReference Include="Northwood.LabAPI">
-      <Version>1.1.7</Version>
-    </PackageReference>
-    <PackageReference Include="RueI">
-      <Version>3.1.2</Version>
     </PackageReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

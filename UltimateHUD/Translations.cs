@@ -1,4 +1,5 @@
-﻿using PlayerRoles;
+﻿using InventorySystem.Items;
+using PlayerRoles;
 using System.Collections.Generic;
 
 namespace UltimateHUD
